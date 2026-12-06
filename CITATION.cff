@@ -2,18 +2,18 @@ cff-version: 1.2.0
 message: "Bu çalışmadan yararlanırsanız lütfen aşağıdaki makaleye atıf yapınız."
 title: "SENTINEL: A Hybrid Rule-Based and Explainable AI Architecture for Internal Network Intrusion Detection and Prevention"
 authors:
-  - family-names: Şen
-    given-names: Arda
   - family-names: Milli
     given-names: Musa
+  - family-names: Şen
+    given-names: Arda
 license: CC-BY-4.0
 preferred-citation:
   type: conference-paper
   title: "SENTINEL: A Hybrid Rule-Based and Explainable AI Architecture for Internal Network Intrusion Detection and Prevention"
   authors:
-    - family-names: Şen
-      given-names: Arda
     - family-names: Milli
+      given-names: Musa
+    - family-names: Şen
       given-names: Musa
   collection-title: "2026 19th International Conference on Information Security and Cryptology (ISCTurkiye)"
   conference:
