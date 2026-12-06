@@ -1,6 +1,6 @@
 # SENTINEL: A Hybrid Rule-Based and Explainable AI Architecture for Internal Network Intrusion Detection and Prevention
 
-[![Conference](https://img.shields.io/badge/Conference-ISCT%C3%BCrkiye%202026-blue)](https://www.iscturkiye.org/)
+[![Conference](https://img.shields.io/badge/Conference-ISCT%C3%BCrkiye%202026-blue)](https://www.iscturkiye.com/)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-11779410-00629B)](https://ieeexplore.ieee.org/document/11779410)
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2F%28ISCTrkiye%2972907.2026.11779410-blue)](https://doi.org/10.1109/%28ISCTrkiye%2972907.2026.11779410)
 
